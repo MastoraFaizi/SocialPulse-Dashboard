@@ -1,0 +1,366 @@
+/* =========================
+   1. General Styles
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #F5EFE6;
+    color: #30221E;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+
+/* =========================
+   2. Header
+========================= */
+
+header {
+    background-color: #30221E;
+    color: #FFFCF7;
+    padding: 30px 35px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+    border: 1px solid #49352D;
+}
+
+header h1 {
+    color: #E5D3C0;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================
+   3. Navigation
+========================= */
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: #806451;
+    color: #FFFFFF;
+    border: 1px solid #806451;
+    padding: 12px 21px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #49352D;
+    border-color: #D8C3AD;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   4. Main Sections
+========================= */
+
+main {
+    max-width: 1400px;
+    margin: auto;
+}
+
+section {
+    background-color: #FFFCF7;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #E6D9CA;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px #30221E08;
+}
+
+section h2 {
+    color: #49352D;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+
+/* =========================
+   5. Search and Filters
+========================= */
+
+input,
+select {
+    background-color: #F5EFE6;
+    color: #30221E;
+    border: 1px solid #D8C3AD;
+    padding: 12px 15px;
+    border-radius: 7px;
+    outline: none;
+    margin: 5px;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    border-color: #806451;
+    box-shadow: 0 0 6px #80645130;
+}
+
+input::placeholder {
+    color: #A18E7D;
+}
+
+
+/* =========================
+   6. Posts Grid
+========================= */
+
+#posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   7. Post Cards
+========================= */
+
+.post-card {
+    background-color: #F5EFE6;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #E6D9CA;
+    transition: 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-4px);
+    border-color: #B99B7D;
+    box-shadow: 0 8px 20px #30221E12;
+}
+
+.post-card h3 {
+    color: #806451;
+    margin-bottom: 12px;
+}
+
+.post-card p {
+    color: #74665C;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   8. Users and Todos
+========================= */
+
+#users-container,
+#todos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+#todos-container {
+    margin-top: 20px;
+}
+
+.user-card,
+.todo-card {
+    background-color: #F5EFE6;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #E6D9CA;
+}
+
+/* User Profile Button */
+
+.user-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-card .view-profile-button {
+    margin-top: auto;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* =========================
+   9. Details and Profile
+========================= */
+
+#post-details,
+#comments-container,
+#profile-container {
+    background-color: #F5EFE6;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+/* User Profile Design */
+
+#profile-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    padding: 30px;
+}
+
+#profile-container h3 {
+    grid-column: 1 / -1;
+    color: #49352D;
+    font-size: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #D8C3AD;
+}
+
+#profile-container p {
+    background-color: #FFFCF7;
+    padding: 15px;
+    border-radius: 9px;
+    border: 1px solid #E6D9CA;
+    color: #49352D;
+    font-size: 15px;
+}
+
+/* =========================
+   10. Todo Statistics
+========================= */
+
+#todo-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+#todo-stats p {
+    background-color: #30221E;
+    color: #E5D3C0;
+    padding: 25px 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid #806451;
+    box-shadow: 0 4px 12px #30221E15;
+}
+
+
+/* =========================
+   11. Loading and Error
+========================= */
+
+#posts-loader {
+    color: #806451;
+    margin-top: 20px;
+}
+
+#posts-error {
+    color: #A94442;
+    margin-top: 15px;
+}
+
+/* User Profile Posts */
+.profile-posts {
+    grid-column: 1 / -1;
+    margin-top: 25px;
+}
+
+.profile-posts h4 {
+    color: #49352D;
+    font-size: 21px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #D8C3AD;
+}
+
+.profile-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.profile-post-card {
+    background-color: #FFFCF7;
+    padding: 20px;
+    border: 1px solid #E6D9CA;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.profile-post-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(48, 34, 30, 0.10);
+}
+
+.profile-post-card h5 {
+    color: #806451;
+    font-size: 16px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.profile-post-card p {
+    color: #74665C;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================
+   12. Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav button {
+        flex: 1;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    input,
+    select {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

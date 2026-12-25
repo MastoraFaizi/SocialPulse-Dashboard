@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>SocialPulse Dashboard</h1>
+
+        <nav>
+            <button id="posts-tab">Posts Feed</button>
+            <button id="users-tab">Users</button>
+            <button id="todos-tab">Todo Tracker</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="posts-section">
+            <h2>Posts Feed</h2>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search posts by title..."
+            >
+
+            <select id="author-filter">
+                <option value="all">All Authors</option>
+            </select>
+
+            <button id="clear-filters">Clear Filters</button>
+
+            <p id="posts-loader">Loading posts...</p>
+
+            <p id="posts-error"></p>
+
+            <div id="posts-grid"></div>
+        </section>
+
+        <section id="users-section" hidden>
+            <h2>Users</h2>
+            <div id="users-container"></div>
+        </section>
+
+        <section id="todos-section" hidden>
+    <h2>Todo Tracker</h2>
+
+    <div id="todo-stats"></div>
+
+    <div id="todo-filters">
+        <button id="all-todos">All Tasks</button>
+        <button id="completed-todos">Completed Tasks</button>
+        <button id="pending-todos">Pending Tasks</button>
+    </div>
+
+    <div id="todos-container"></div>
+</section>
+
+        <section id="details-section" hidden>
+            <h2>Post Details</h2>
+            <div id="post-details"></div>
+            <div id="comments-container"></div>
+            <button id="back-button">Back</button>
+        </section>
+
+        <section id="profile-section" hidden>
+            <h2>User Profile</h2>
+            <div id="profile-container"></div>
+            <button id="profile-back-button">Back</button>
+        </section>
+
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>
